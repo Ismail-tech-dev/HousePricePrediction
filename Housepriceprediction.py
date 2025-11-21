@@ -1,9 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Fri Nov 21 22:06:25 2025
 
-@author: Ismail
-"""
 
 
 
